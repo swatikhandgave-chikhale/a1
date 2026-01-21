@@ -11,3 +11,10 @@ if a1==a1[::-1]:
    print("palandrom")
 else:
    print("not palandrom")
+
+
+num=int(input("enter number"))
+if num%2==0:
+   print("number is even")
+else:
+   print("number is odd")
